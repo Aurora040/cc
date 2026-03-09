@@ -1,0 +1,6 @@
+# 忽略主目录下所有内容
+*
+
+# 只允许提交 snake.html
+!snake.html
+!.gitignore
